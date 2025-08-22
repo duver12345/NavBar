@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components {
+  .navbar {
+    @apply bg-indigo-600 text-white p-4 flex items-center justify-between;
+  }
+  
+  .navbar-logo {
+    @apply text-xl font-bold;
+  }
+  
+  .navbar-menu {
+    @apply hidden md:flex space-x-4;
+  }
+  
+  .navbar-menu-item {
+    @apply hover:text-indigo-300;
+  }
+  
+  .navbar-toggle {
+    @apply md:hidden text-white focus:outline-none;
+  }
+}
+@layer utilities {
+  .navbar-menu-open {
+    @apply block;
+  }
+  .navbar-menu-closed {
+    @apply hidden;
+  }
+}
